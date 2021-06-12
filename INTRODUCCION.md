@@ -45,3 +45,5 @@ estadística de los juegos utilizados y cantidad de juegos utilizados por los pa
 es vital para ver la rentabilidad de este tipo de compra.
 ***
 
+![](https://revistaitnow.com/wp-content/uploads/2020/03/Pagos-M%C3%B3viles1-770x540.jpg)
+
