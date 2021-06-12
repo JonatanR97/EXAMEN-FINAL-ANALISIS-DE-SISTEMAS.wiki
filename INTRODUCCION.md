@@ -21,7 +21,12 @@ Objetivo:
 Como es de su conocimiento al ir a juegos de feria se debe comprar en cada juego el ingreso o en otras se compra un
 paquete de tickets y se puede accedes a cierto numero de juegos. Pero se tiene un parque que ya no quiere utilizar
 efectivo, en su lugar quiere utilizar una aplicación que funcione como una billetera electrónica.
+
+***
+
 El escenario es el siguiente:
+***
+
 El usuario por medio de la aplicación deberá comprar un paquete, los paquetes pueden ser:
 10 juegos
 20 juegos
