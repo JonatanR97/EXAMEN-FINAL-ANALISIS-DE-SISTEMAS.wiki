@@ -24,7 +24,7 @@ efectivo, en su lugar quiere utilizar una aplicación que funcione como una bill
 
 ***
 
-El escenario es el siguiente:
+**El escenario es el siguiente:**
 ***
 
 El usuario por medio de la aplicación deberá comprar un paquete, los paquetes pueden ser:
