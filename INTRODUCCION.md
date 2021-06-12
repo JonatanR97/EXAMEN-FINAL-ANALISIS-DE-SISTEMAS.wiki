@@ -5,9 +5,9 @@ Es un proceso considerado pesado y preferentemente aplicable a grandes equipos d
 # GIT HUB
 Se utilizo el repositorio github para la correcta planificación al momento de la realización del análisis del sistema.
 BENIFICIOS DE LA CORRECTA UTILIZACION DE GIT HUB
--Seguimiento de errores y correcciones.
--Búsqueda rápida.
--Permite descargar archivo en cada actividad.
--Posibilita la importación en Git, SVN o TFS.
--Puedes gestionar proyectos por medio de etiquetas y responsabilidades.
+1. Seguimiento de errores y correcciones.
+2. Búsqueda rápida.
+3. Permite descargar archivo en cada actividad.
+4. Posibilita la importación en Git, SVN o TFS.
+5. Puedes gestionar proyectos por medio de etiquetas y responsabilidades.
 
