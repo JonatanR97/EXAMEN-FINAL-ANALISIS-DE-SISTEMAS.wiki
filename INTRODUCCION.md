@@ -1,6 +1,7 @@
 # METODOLOGIA RUP 
 Se utiliza el enfoque de la orientación a objetos en su diseño y está diseñado y documentado el uso de la notación UML (Unified Modeling Language) para  ilustrar los procesos en acción. Utiliza técnicas y prácticas probadas comercialmente.
 Es un proceso considerado pesado y preferentemente aplicable a grandes equipos de desarrollo y grandes proyectos, pero el hecho de que es ampliamente personalizable que permite adaptarse a proyectos de cualquier escala.
+![](http://4.bp.blogspot.com/-UhWzNG4p9o8/VkpFagwDRNI/AAAAAAAAAKE/I5oSXM6oF0A/s1600/meto.png)
 
 # GIT HUB
 Se utilizo el repositorio github para la correcta planificación al momento de la realización del análisis del sistema.
@@ -10,6 +11,8 @@ BENIFICIOS DE LA CORRECTA UTILIZACION DE GIT HUB
 3. Permite descargar archivo en cada actividad.
 4. Posibilita la importación en Git, SVN o TFS.
 5. Puedes gestionar proyectos por medio de etiquetas y responsabilidades.
+
+![](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2017/12/gitHub.png)
 
 # ANALISIS A REALIZAR
 Billetera Electrónica para Juegos de Feria
