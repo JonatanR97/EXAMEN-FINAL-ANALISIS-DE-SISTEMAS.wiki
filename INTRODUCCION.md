@@ -28,9 +28,9 @@ El escenario es el siguiente:
 ***
 
 El usuario por medio de la aplicación deberá comprar un paquete, los paquetes pueden ser:
-1. 10 juegos
-2. 20 juegos
-3. Sin restricción (sin límite de juegos)
+> 10 juegos
+> 20 juegos
+> Sin restricción (sin límite de juegos)
 
 ***
 
