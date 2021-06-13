@@ -1,4 +1,5 @@
-https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/1
+
+https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/1#issuecomment-860163788
 ***
 
 # Plan de Desarrollo de Software
