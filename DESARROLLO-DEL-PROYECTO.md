@@ -1,5 +1,4 @@
 
-https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/1#issuecomment-860163788
 ***
 
 # Plan de Desarrollo de Software
@@ -22,6 +21,7 @@ El sistema de propuesto debe ser aplicable a todas las áreas de la feria y debe
 ### Resumen
 Es necesario crear un sistema que pueda rastrear las operaciones de la feria, en el que se puedan mostrar automáticamente las herramientas necesarias para la gestión de gastos, ingresos, descuentos, los diferentes accesos a los paquetes de los juegos, personal administrativo y el sistema.
 
+https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/1#issuecomment-860163788
 ***
 
 # VISTA GENERAL DEL PROYECTO
