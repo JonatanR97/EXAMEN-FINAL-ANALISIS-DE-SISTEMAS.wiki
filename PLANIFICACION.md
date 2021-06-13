@@ -9,6 +9,8 @@ Esta sección incluye varios detalles de los eventos que ocurren durante la impl
 ## Calendario del proyecto
 El calendario gestiona los detalles creados dentro del horario de trabajo para que coincidan con las fechas especificadas por el contratista que el tiempo estimulado es para 3 meses.
 
+![](https://i.ibb.co/gghZwMV/Whats-App-Image-2021-06-13-at-12-39-55-AM.jpg)
+
 ## Seguimiento y control del proyecto
 Existen algunas reglas para realizar tareas que deben realizarse estrictamente, para lograr un desempeño equilibrado y para llevar a cabo las funciones correctamente. Esto se especificará en este. Para comprender mejor el progreso del proyecto y tomar las acciones adecuadas para mejorarlo.
 
