@@ -72,4 +72,8 @@ Se deberá incluir a diferentes integrantes que implementaran diferentes ramas s
 Los requisitos de la interfaz que será aplicado a los requerimientos de estos, ya que debe estar capacitado el usuario, para que este al usarlo se le sea fácil de utilizar y a la vez sea óptimo para el manejo del software.
 
 
+***
+# Roles y responsabilidades
+
+![](https://ibb.co/f2Q84rs)
 
