@@ -17,7 +17,7 @@ El desarrollo se llevará a cabo en base a fases con una o más iteraciones en c
 
 ![](https://i.ibb.co/fdp6DW3/Whats-App-Image-2021-06-13-at-12-11-02-AM.jpg)
 
-### 1Fase de inicio
+### Fase de inicio
 En esta etapa, los requisitos de software se desarrollan desde el punto de vista del usuario y se configuran para mejorar la configuración del sistema. Recibir una respuesta para su consideración tiene las siguientes ventajas: De acuerdo con este plan de desarrollo para que el usuario pueda comprar los paquetes de juegos, paquetes de 10 juegos/ paquetes para 20 juegos/ sin restricción (sin límite de juegos) esto marcan el final de esta etapa. 
 
 ![](https://i.ibb.co/FHDRb3D/Whats-App-Image-2021-06-13-at-12-14-06-AM.jpg)
