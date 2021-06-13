@@ -79,10 +79,15 @@ Los requisitos de la interfaz que será aplicado a los requerimientos de estos, 
 # Roles y responsabilidades
 ![](https://i.ibb.co/hyCXD2S/Whats-App-Image-2021-06-13-at-12-02-59-AM.jpg)
 
+[Link lo Direcciona a la actividad especifico para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/4#issuecomment-860165669)
 
 ***
 # Gestión del Proyecto
 Este será un conductor a lo largo de la elaboración de este, con ello fijará los recursos disponibles, la división de trabajo en equipo y la creación del software.
 
+[Link lo Direcciona a la actividad especifico para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/5#issuecomment-860165864)
+
 # Estimaciones del Proyecto
-Encargado de la estimación del tiempo en la elaboración del sistema de método de pago electrónico que funcionara como billetera electrónica para la compra de paquetes de juegos de feria, sin embargo, se deben de tomar diferentes decisiones, con ello todo el contenido y todo lo que 
+Encargado de la estimación del tiempo en la elaboración del sistema de método de pago electrónico que funcionara como billetera electrónica para la compra de paquetes de juegos de feria, sin embargo, se deben de tomar diferentes decisiones, con ello todo el contenido y todo lo que se desea implementar en el sistema.
+
+[Link lo Direcciona a la actividad especifico para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/6#issuecomment-860166032)
