@@ -58,5 +58,18 @@ El plan del desarrollo del sistema se revisará semanalmente testeando y verific
 Se verifica la integridad del proyecto para poder refinar detalles del ya mencionado programa.
 
 
+***
+# Organización del proyecto
+## Participantes del proyecto
+Se deberá incluir a diferentes integrantes que implementaran diferentes ramas sobre el proyecto.
+1. Director del Proyecto
+2. Base de datos
+3. Análisis y Diseño
+4. Software
+5. Programador
+
+## Interfases externas
+Los requisitos de la interfaz que será aplicado a los requerimientos de estos, ya que debe estar capacitado el usuario, para que este al usarlo se le sea fácil de utilizar y a la vez sea óptimo para el manejo del software.
+
 
 
