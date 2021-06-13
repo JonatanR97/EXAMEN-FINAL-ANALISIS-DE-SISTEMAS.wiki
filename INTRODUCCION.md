@@ -50,5 +50,4 @@ es vital para ver la rentabilidad de este tipo de compra.
 
 ![](https://revistaitnow.com/wp-content/uploads/2020/03/Pagos-M%C3%B3viles1-770x540.jpg)
 
-![](https://previews.123rf.com/images/llesia/llesia1602/llesia160200007/51629532-ilustraci%C3%B3n-del-vector-del-dise%C3%B1o-conceptos-planas-de-los-m%C3%A9todos-de-pago-en-l%C3%ADnea-banca-por-internet-compras-.jpg)
-
+![](https://i.ibb.co/BrKBTpk/Whats-App-Image-2021-06-13-at-12-52-26-AM.jpg)
