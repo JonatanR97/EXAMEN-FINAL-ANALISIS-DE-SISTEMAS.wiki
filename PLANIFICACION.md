@@ -14,4 +14,5 @@ Existen algunas reglas para realizar tareas que deben realizarse estrictamente, 
 
 ## Planificación del proyecto
 El desarrollo se llevará a cabo en base a fases con una o más iteraciones en cada una de ellas. A continuación, se muestra una distribución de tiempos y el número de iteraciones de cada fase.
+
 ![](https://i.ibb.co/fdp6DW3/Whats-App-Image-2021-06-13-at-12-11-02-AM.jpg)
