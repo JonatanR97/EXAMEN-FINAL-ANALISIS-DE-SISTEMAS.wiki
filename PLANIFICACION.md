@@ -39,11 +39,16 @@ En esta fase se preparan dos release para distribución, asegurando una los camb
 
 ![](https://i.ibb.co/vjJBPxM/Whats-App-Image-2021-06-13-at-12-50-39-AM.jpg)
 
+[Link lo Direcciona a la actividad especifica para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/7#issuecomment-860271017)
+
 ### Diario de Ejecución
 A continuación, se muestra una lista de los principales proyectos, que incluyen las fases o etapas del proyecto según el proceso. La siguiente figura ilustra este proceso. En este proceso, las sombras muestran respeto por cada área durante el desarrollo.
 
 ![](https://i.ibb.co/BrKBTpk/Whats-App-Image-2021-06-13-at-12-52-26-AM.jpg)
 
 ![](https://i.ibb.co/C7Ynyb6/Whats-App-Image-2021-06-13-at-12-53-23-AM.jpg)
+
+[Link lo Direcciona a la actividad especifica para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/8#issuecomment-860271291)
+
 
 
