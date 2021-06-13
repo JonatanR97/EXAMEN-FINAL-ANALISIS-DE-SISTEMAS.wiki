@@ -20,3 +20,43 @@ El sistema de propuesto debe ser aplicable a todas las áreas de la feria y debe
 
 ### Resumen
 Es necesario crear un sistema que pueda rastrear las operaciones de la feria, en el que se puedan mostrar automáticamente las herramientas necesarias para la gestión de gastos, ingresos, descuentos, los diferentes accesos a los paquetes de los juegos, personal administrativo y el sistema.
+
+***
+
+# VISTA GENERAL DEL PROYECTO
+### Objetivo
+Desarrollar un sistema que satisfaga las necesidades y en el que podamos realizar un seguimiento de las actividades de los paquetes de los juegos en la feria con el fin de crear orden y facilitar la gestión de los usuarios y así mismo facilitar también a la administración.
+## Suposiciones y restricciones
+### Suposiciones:
+1. Capacitar a los administradores para el manejo correcto del sistema y que su uso sea lo más descifrable para el buen manejo del sistema.
+2. La información almacenada del sistema será totalmente resguardada por el sistema para poder esquivar el rapto de información y la huida de datos.
+3. El sistema será un proceso eficiente en la gestión de los pagos de los paquetes de los juegos.
+### Restricciones:
+1. Solo los administradores podrán ingresar al registro de datos del sistema y nunca podrán ser modificadas una vez ingresadas únicamente que los 
+   administradores lo permitan.
+2. Solo los administradores pueden gestionar lo de los descuentos y el manejo de paquetes de los juegos incluyendo el precio.
+3. La información solo la puede modificar y alterada por el administrador.
+ 
+## ENTREGABLES DEL PROYECTO
+### Fase 1
+1. Calendarios de trabajo
+2. Documento del software
+3. Presupuesto al Usuario
+
+### Fase 2
+1. Recopilación de información.
+2. Especificaciones de los diagramas.
+3. Modelo de despliegue.
+
+### Fase 3
+1. Presentación de los nuevos avances del software.
+2. Desarrollo de la base de datos.
+3. Verificación del sistema en el caso de que se presente fallas y modificaciones.
+
+## Evolución del plan del software
+El plan del desarrollo del sistema se revisará semanalmente testeando y verificando la integridad de la base de datos y ver si el software necesita cambios y modificaciones.
+Se verifica la integridad del proyecto para poder refinar detalles del ya mencionado programa.
+
+
+
+
