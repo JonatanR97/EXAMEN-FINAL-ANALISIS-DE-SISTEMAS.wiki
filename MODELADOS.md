@@ -15,6 +15,17 @@ El Administrador de dichos juegos solicito el proyecto de desarrollo de software
 ### Modelo de Caso de uso del Negocio
 ![](https://i.ibb.co/34Y0VbJ/1190-18-10660-DIAGRAMAS-CASO-DE-USOS.png)
 
+### Modelo del Dominio
+
+![](https://i.ibb.co/kKsgV0h/1190-18-10660-DIAGRAMAS-RELACIONES.png)
+
+![](https://i.ibb.co/KyNzBqs/1190-18-10660-DIAGRAMAS-ADMIN.png)
+
+### Modelos de Objetos del Negocio
+
+![](https://i.ibb.co/nbcXz7q/1190-18-10660-DIAGRAMAS-PAGOS.png)
+
+![](https://i.ibb.co/N9smRZh/1190-18-10660-DIAGRAMAS-PAQUETES.png)
 
 
 
