@@ -1,5 +1,6 @@
 
 ***
+[INFORME COMPLETO DEL PROYECTO](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/11#issuecomment-860271953)
 
 # Plan de Desarrollo de Software
 
