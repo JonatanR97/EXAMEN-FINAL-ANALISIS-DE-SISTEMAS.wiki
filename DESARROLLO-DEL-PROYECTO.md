@@ -58,6 +58,7 @@ Desarrollar un sistema que satisfaga las necesidades y en el que podamos realiza
 El plan del desarrollo del sistema se revisará semanalmente testeando y verificando la integridad de la base de datos y ver si el software necesita cambios y modificaciones.
 Se verifica la integridad del proyecto para poder refinar detalles del ya mencionado programa.
 
+[Link lo Direcciona a la actividad especifica para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/2#issuecomment-860164892)
 
 ***
 # Organización del proyecto
