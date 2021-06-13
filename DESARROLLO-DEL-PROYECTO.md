@@ -74,6 +74,5 @@ Los requisitos de la interfaz que será aplicado a los requerimientos de estos, 
 
 ***
 # Roles y responsabilidades
-
-![](https://ibb.co/f2Q84rs)
+![](https://i.ibb.co/hyCXD2S/Whats-App-Image-2021-06-13-at-12-02-59-AM.jpg)
 
