@@ -58,7 +58,7 @@ Desarrollar un sistema que satisfaga las necesidades y en el que podamos realiza
 El plan del desarrollo del sistema se revisará semanalmente testeando y verificando la integridad de la base de datos y ver si el software necesita cambios y modificaciones.
 Se verifica la integridad del proyecto para poder refinar detalles del ya mencionado programa.
 
-[Link lo Direcciona a la actividad especifica para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/2#issuecomment-860164892)
+[Link lo Direcciona a la actividad especifico para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/2#issuecomment-860164892)
 
 ***
 # Organización del proyecto
@@ -73,6 +73,7 @@ Se deberá incluir a diferentes integrantes que implementaran diferentes ramas s
 ## Interfases externas
 Los requisitos de la interfaz que será aplicado a los requerimientos de estos, ya que debe estar capacitado el usuario, para que este al usarlo se le sea fácil de utilizar y a la vez sea óptimo para el manejo del software.
 
+[Link lo Direcciona a la actividad especifico para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/3#issuecomment-860165192)
 
 ***
 # Roles y responsabilidades
